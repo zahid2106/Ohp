@@ -1,11 +1,20 @@
-<div align="center">
+# PNS Alamgir – Karachi Harbour
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A single-file 3D naval simulator built with Three.js (`0.160.0` from cdnjs) and Web Audio API. Designed for Android phone browsers and desktop browsers.
 
-  <h1>Built with AI Studio</h2>
+## Quick Deploy to GitHub Pages
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+1. Create a new public repository on GitHub.
+2. Upload `index.html` to the root of the repository (and optionally this `README.md`).
+3. Open **Settings → Pages**.
+4. Under **Build and deployment**, set **Source** to **Deploy from a branch**, choose `main` and `/ (root)`, then click **Save**.
+5. Wait about a minute, then open the published GitHub Pages URL on your phone or desktop.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Controls
 
-</div>
+- **Mobile:** Drag the steering wheel to set rudder, tap telegraph notches (`FULL / HALF / SLOW / STOP / ASTN`), drag on the sea/sky to aim the 76mm gun (or orbit in `ORBIT` camera), tap `76MM` / `ASM` to switch weapons, `LOCK` to cycle targets, and hold `FIRE`.
+- **Desktop:** `W`/`S` (or `↑`/`↓`) Engine Telegraph · `A`/`D` (or `←`/`→`) Rudder · `Space` Fire · `1`/`2` Switch Weapon · `L` Lock Target · `C` Camera · `H` Ship Horn · `M` Mute · `P`/`Esc` Pause.
+
+## Adding New Levels
+
+All map geometry, buoys, speed limits, docking berth, and enemy waves live in the `LEVELS` array at the top of the `<script>` inside `index.html`. Add another entry object to define Level 2, Level 3, and beyond.
